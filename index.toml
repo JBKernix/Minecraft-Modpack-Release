@@ -98,6 +98,11 @@ hash = "97e85799f2ee1dfc4488725ca98d7a13bbdab07d22b99131f3c50e25e9cc9d04"
 metafile = true
 
 [[files]]
+file = "mods/create-ender-transmission.pw.toml"
+hash = "916b177ba366e50465d832618da9bd64dc84d7ff2a9a2af40c96b5ef33c30f5a"
+metafile = true
+
+[[files]]
 file = "mods/create-o-plenty.pw.toml"
 hash = "c430ed4de730f554138768eba9a85f3b93eb81c50cf76eb741048c5ea57bed7a"
 metafile = true
