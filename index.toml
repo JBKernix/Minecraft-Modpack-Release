@@ -33,8 +33,8 @@ file = "datapacks/crabbers-lanternfish-fix.zip"
 hash = "c93367379dc40bd689a883745383a63cb9eb5e8ab64136792d1f61590ea35e4b"
 
 [[files]]
-file = "mods/1-20-1-1-5-41-2500.pw.toml"
-hash = "47b50817413526e42c871b4d67c2a9d2837e56f4941e32b66352933aff78337c"
+file = "mods/1-20-1-1-5-42-2509.pw.toml"
+hash = "29e7e88f13e2ab7fd2e60a5fc25f8afc142869a41d59c74f0f02b555faf3ee2c"
 metafile = true
 
 [[files]]
@@ -43,8 +43,8 @@ hash = "3697e4297d85f621a1416166d1dabffe25b9528c4a5937aec8e8c8fd1031f266"
 metafile = true
 
 [[files]]
-file = "mods/15-75-0-242-for-forge-1-20-1.pw.toml"
-hash = "7b94bdae2265d15b9a549bda250de767ec297a2def9a44d07fb14f52e3438d15"
+file = "mods/15-75-0-244-for-forge-1-20-1.pw.toml"
+hash = "45474fcd1c7e94d420da40e59d715985822b68e5eea68420c3607a38aa5016df"
 metafile = true
 
 [[files]]
@@ -163,8 +163,8 @@ hash = "8242179869556f615dd42cce86f476e2bf66cef59f58c4a9b5898463808e4535"
 metafile = true
 
 [[files]]
-file = "mods/modernfix-forge-5-28-8-mc1-20-1-jar.pw.toml"
-hash = "fe89c97f018be594d17e7ba9caf8c46f1eec3afa7ad21e6e8c79a92d8640376c"
+file = "mods/modernfix-forge-5-28-9-mc1-20-1-jar.pw.toml"
+hash = "a3c26f96a79e65948268aae8bc9618a8a8546683c266d93893058cb669e4faef"
 metafile = true
 
 [[files]]

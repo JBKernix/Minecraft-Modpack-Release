@@ -1,0 +1,13 @@
+name = "15.75.0.244 for Forge 1.20.1"
+filename = "jei-1.20.1-forge-15.75.0.244.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+hash-format = "sha512"
+hash = "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910"
+
+[update]
+[update.modrinth]
+mod-id = "u6dRKJwZ"
+version = "8v3RFqan"

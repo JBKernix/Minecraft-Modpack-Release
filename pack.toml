@@ -1,12 +1,12 @@
 name = "Falix Modpack 1.20.1"
 author = "JBKernix"
-version = "0.2.0"
+version = "0.2.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "24ccc7542e15c7b945cb10a652336aff9ed92f8c1dd5eec71f703d5398f7ebdf"
+hash = "d05c142127a7fbf0a53539995b5590bf5b1ef6c050de5dfb85307eb7480c85ad"
 
 [versions]
 forge = "47.4.28"
