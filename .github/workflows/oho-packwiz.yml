@@ -1,0 +1,57 @@
+name: Sync Packwiz after oho optimization
+
+on:
+  workflow_dispatch:
+    inputs:
+      sunday:
+        description: Korean Sunday (YYYY-MM-DD). A past Sunday is allowed for validation only.
+        required: true
+        type: string
+      publish:
+        description: Publish verified changes on that Sunday. Leave off for validation.
+        default: false
+        type: boolean
+
+concurrency:
+  group: oho-packwiz-main
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    if: github.repository == 'JBKernix/Minecraft-Modpack-Release' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+
+      - name: Install pinned Packwiz
+        env:
+          GOTOOLCHAIN: go1.24.6
+        run: |
+          set -euo pipefail
+          GOBIN="$RUNNER_TEMP/packwiz-bin" go install github.com/packwiz/packwiz@170b22d785959dda5876b54b7f16e1b807a57fb6
+          printf '%s\n' "$RUNNER_TEMP/packwiz-bin" >> "$GITHUB_PATH"
+
+      - name: Verify Falix and prepare Packwiz
+        id: sync
+        env:
+          FALIX_API_KEY: ${{ secrets.FALIX_API_KEY }}
+          SUNDAY: ${{ inputs.sunday }}
+          PUBLISH: ${{ inputs.publish }}
+        run: python3 .github/scripts/oho-packwiz.py
+
+      - name: Publish verified release to main
+        if: inputs.publish && steps.sync.outputs.version != ''
+        env:
+          PACK_VERSION: ${{ steps.sync.outputs.version }}
+        run: |
+          set -euo pipefail
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish Packwiz $PACK_VERSION with verified oho mod versions"
+          git push origin HEAD:refs/heads/main
