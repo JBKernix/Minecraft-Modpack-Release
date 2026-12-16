@@ -1,4 +1,6 @@
 # draft: exclude runtime/state data
+/.github/
+/README.md
 journeymap/
 xaero/
 world/

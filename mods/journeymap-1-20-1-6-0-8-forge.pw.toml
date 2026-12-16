@@ -1,13 +1,12 @@
-name = "journeymap-1.20.1-6.0.8+forge"
-filename = "journeymap-forge-1.20.1-6.0.8.jar"
+name = "JourneyMap"
+filename = "journeymap-forge-1.20.1-6.0.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/ScfRaRCZ/journeymap-forge-1.20.1-6.0.8.jar"
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/qzSNw4XG/journeymap-forge-1.20.1-6.0.9.jar"
 hash-format = "sha512"
-hash = "eba2e38a791a02025367033c9519eb62f18b4571efb11cc745d26161e32500632c7d1b0cbcaa8dc4c1bc4734f347fdbf5097a200f8f0c7e53dd733082b2dcbba"
+hash = "c86f9d9f1d7fbb49347c3a5820f97083865373e5fbc946e894b143c2a9fae920871af133ff74f17565e6729a6d7ab01745438a3a9e78ceb87471b5c8c22fabd6"
 
-[update]
 [update.modrinth]
 mod-id = "lfHFW1mp"
-version = "ScfRaRCZ"
+version = "qzSNw4XG"
