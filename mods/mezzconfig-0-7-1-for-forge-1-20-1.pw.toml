@@ -1,12 +1,12 @@
 name = "MezzConfig"
-filename = "mezz_config-1.20.1-forge-0.7.4.jar"
+filename = "mezz_config-1.20.1-forge-0.7.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/MoVMSmoS/mezz_config-1.20.1-forge-0.7.4.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/dZht77ga/mezz_config-1.20.1-forge-0.7.5.jar"
 hash-format = "sha512"
-hash = "e7aeee5da78a1d571c89cafb907f60acf33527cf99fd18b44209bbad1bc907eba9a9a920687786dfd1abf00944e7a1400c764c36089aabe307110c526b884bac"
+hash = "03d6489e5525508b6a7fba0deb8394e7410d40e6b329ac601155d8672ad07fc7c754fa24340e00abfe73f52442e0abc8d98b59259a3ac199929cc4678a3e044d"
 
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "MoVMSmoS"
+version = "dZht77ga"

@@ -1,13 +1,12 @@
 name = "modernfix-forge-5.28.9+mc1.20.1.jar"
-filename = "modernfix-forge-5.28.9+mc1.20.1.jar"
+filename = "modernfix-forge-5.28.14+mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar"
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/LIS9Aj7N/modernfix-forge-5.28.14%2Bmc1.20.1.jar"
 hash-format = "sha512"
-hash = "3030c924c9b059fe7154c06d4c6c061eb152c5c543207cdf1e884775aac34842b8c2d279abf13e97a077a2835b845efddc717f11d6f134c99d5335d120754026"
+hash = "51c57543363f00d1d43c30fceda216f654b27e29cc1237b762d15cb144947aec85d2d58114f44a42f096b99ff8214a93306ebc6d33d73c59fadc23036eb15d59"
 
-[update]
 [update.modrinth]
 mod-id = "nmDcB62a"
-version = "bN1zN6sT"
+version = "LIS9Aj7N"
