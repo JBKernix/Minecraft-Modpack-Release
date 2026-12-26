@@ -34,7 +34,7 @@ hash = "c93367379dc40bd689a883745383a63cb9eb5e8ab64136792d1f61590ea35e4b"
 
 [[files]]
 file = "mods/1-20-1-1-5-42-2509.pw.toml"
-hash = "bbf905f29e727a1a8c382f32adc15ddafc347ec9e7711cc222b8c17f90603049"
+hash = "87df1dbbd27bf0d3b89668f8e9fcf2d32021fdd85a260930573a9ff27dd933cd"
 metafile = true
 
 [[files]]
@@ -164,12 +164,12 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig-0-7-1-for-forge-1-20-1.pw.toml"
-hash = "8d0abd326e764d88506b4b1c0ab26ff762b1e01c9f3683e82868b21a68365498"
+hash = "18f9f25dac340cfe9abac497eb53cf82eceeec5cba91a82aa46f857cd7bc073d"
 metafile = true
 
 [[files]]
 file = "mods/modernfix-forge-5-28-9-mc1-20-1-jar.pw.toml"
-hash = "4256eebcb7242e3236e6dcc4ac7266e8725037bd9b59af01760872b549621618"
+hash = "27d8bf2a9d5f959bd8be70ac017475085989627db840ef45684fae5d4e5e50ea"
 metafile = true
 
 [[files]]

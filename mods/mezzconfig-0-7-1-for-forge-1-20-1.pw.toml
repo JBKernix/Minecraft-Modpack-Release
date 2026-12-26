@@ -1,12 +1,12 @@
 name = "MezzConfig"
-filename = "mezz_config-1.20.1-forge-0.7.5.jar"
+filename = "mezz_config-1.20.1-forge-0.7.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/dZht77ga/mezz_config-1.20.1-forge-0.7.5.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/Jwr2EwNV/mezz_config-1.20.1-forge-0.7.6.jar"
 hash-format = "sha512"
-hash = "03d6489e5525508b6a7fba0deb8394e7410d40e6b329ac601155d8672ad07fc7c754fa24340e00abfe73f52442e0abc8d98b59259a3ac199929cc4678a3e044d"
+hash = "332d2fc549a7a67bfa7a358f755e815fe9e4e7bfa52c905ba3f174c2a1f551d7854ce4222f0f47e7c1cf373915b859f6a78bf9e7c5295b1cbba458230db03769"
 
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "dZht77ga"
+version = "Jwr2EwNV"
